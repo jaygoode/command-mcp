@@ -1,12 +1,13 @@
 
 [project]
 name = "johnny-dev-command-mcp-uipath-poc"
-version = "0.1.4"
+version = "0.1.9"
 description = "My MCP server for UiPath Command MCP"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
   "mcp>=1.27.0",
+  "openpyxl>=3.1.5",
 ]
 
 [project.scripts]
