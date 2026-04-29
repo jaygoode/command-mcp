@@ -1,0 +1,13 @@
+
+[project]
+name = "johnny-dev-command-mcp-uipath-poc"
+version = "0.1.4"
+description = "My MCP server for UiPath Command MCP"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "mcp>=1.27.0",
+]
+
+[project.scripts]
+johnny-dev-command-mcp-uipath-poc = "uipath_command_mcp_server.server:main"
